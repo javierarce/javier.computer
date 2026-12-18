@@ -99,6 +99,28 @@ test("Liquid photo blocks keep nesting, captions, and following Markdown links",
   );
 });
 
+test("social card image URLs are percent-encoded", async () => {
+  const liquid = createLiquid(markdown, () => ({ url: "https://example.com" }));
+  const title = "Dos pequeños objetos & más #1";
+  for (const page of [
+    { layout: "post", title },
+    { layout: "newsletter", title },
+    { category: "maps", description: title },
+  ]) {
+    const html = await liquid.parseAndRender("{% include meta.html %}", {
+      page,
+    });
+    const urls = [
+      ...html.matchAll(/(?:og|twitter):image" content="([^"]+)"/g),
+    ].map((match) => match[1]);
+    assert.equal(urls.length, 2);
+    for (const url of urls) {
+      assert.match(url, /^[\x21-\x7e]+$/);
+      assert.equal(new URL(url).searchParams.get("title"), title);
+    }
+  }
+});
+
 test("photo list respects per-image locations in reportage thumbnails", async () => {
   const liquid = createLiquid(markdown, () => ({}));
   const { data } = frontMatter(
