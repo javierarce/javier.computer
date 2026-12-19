@@ -1,7 +1,107 @@
 {
-  "updated_at": "2026-11-21",
-  "count": 1131,
+  "updated_at": "2026-12-19",
+  "count": 1141,
   "movies": [
+    {
+      "watched_on": "2026-12-18",
+      "title": "Chronovisor",
+      "year": 2026,
+      "rating": 4.5,
+      "liked": true,
+      "stars": "★★★★½",
+      "rewatched": false,
+      "permalink": "chronovisor"
+    },
+    {
+      "watched_on": "2026-12-17",
+      "title": "Analog",
+      "year": 2026,
+      "rating": null,
+      "liked": false,
+      "stars": "",
+      "rewatched": false,
+      "permalink": "analog-2026"
+    },
+    {
+      "watched_on": "2026-12-16",
+      "title": "Cold War",
+      "year": 2018,
+      "rating": 4,
+      "liked": false,
+      "stars": "★★★★",
+      "rewatched": false,
+      "permalink": "cold-war-2018"
+    },
+    {
+      "watched_on": "2026-12-13",
+      "title": "Wild Horse Nine",
+      "year": 2026,
+      "rating": 2.5,
+      "liked": false,
+      "stars": "★★½",
+      "rewatched": false,
+      "permalink": "wild-horse-nine"
+    },
+    {
+      "watched_on": "2026-12-11",
+      "title": "Clayface",
+      "year": 2026,
+      "rating": 2,
+      "liked": false,
+      "stars": "★★",
+      "rewatched": false,
+      "permalink": "clayface"
+    },
+    {
+      "watched_on": "2026-12-10",
+      "title": "NAZA",
+      "year": 2026,
+      "rating": null,
+      "liked": true,
+      "stars": "",
+      "rewatched": false,
+      "permalink": "naza"
+    },
+    {
+      "watched_on": "2026-12-09",
+      "title": "Jeff Bridges‘ analoges Abenteuer",
+      "year": 2026,
+      "rating": null,
+      "liked": false,
+      "stars": "",
+      "rewatched": false,
+      "permalink": "jeff-bridges-analoges-abenteuer"
+    },
+    {
+      "watched_on": "2026-12-07",
+      "title": "Ida",
+      "year": 2013,
+      "rating": 4,
+      "liked": true,
+      "stars": "★★★★",
+      "rewatched": false,
+      "permalink": "ida"
+    },
+    {
+      "watched_on": "2026-12-06",
+      "title": "Fatherland",
+      "year": 2026,
+      "rating": 4,
+      "liked": false,
+      "stars": "★★★★",
+      "rewatched": false,
+      "permalink": "fatherland-2026"
+    },
+    {
+      "watched_on": "2026-12-05",
+      "title": "Whalefall",
+      "year": 2026,
+      "rating": 3,
+      "liked": false,
+      "stars": "★★★",
+      "rewatched": false,
+      "permalink": "whalefall"
+    },
     {
       "watched_on": "2026-11-21",
       "title": "Avedon",
