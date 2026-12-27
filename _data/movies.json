@@ -1,7 +1,77 @@
 {
-  "updated_at": "2026-12-19",
-  "count": 1141,
+  "updated_at": "2026-12-27",
+  "count": 1148,
   "movies": [
+    {
+      "watched_on": "2026-12-27",
+      "title": "Club Kid",
+      "year": 2026,
+      "rating": 3,
+      "liked": false,
+      "stars": "★★★",
+      "rewatched": false,
+      "permalink": "club-kid"
+    },
+    {
+      "watched_on": "2026-12-26",
+      "title": "Tightrope",
+      "year": 1984,
+      "rating": 3,
+      "liked": false,
+      "stars": "★★★",
+      "rewatched": false,
+      "permalink": "tightrope"
+    },
+    {
+      "watched_on": "2026-12-25",
+      "title": "Pickpocket",
+      "year": 1997,
+      "rating": 4.5,
+      "liked": true,
+      "stars": "★★★★½",
+      "rewatched": false,
+      "permalink": "pickpocket-1997"
+    },
+    {
+      "watched_on": "2026-12-23",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "year": 2026,
+      "rating": 3,
+      "liked": false,
+      "stars": "★★★",
+      "rewatched": false,
+      "permalink": "the-further-mis-adventures-of-cliff-booth"
+    },
+    {
+      "watched_on": "2026-12-22",
+      "title": "Paper Tiger",
+      "year": 2026,
+      "rating": 2.5,
+      "liked": false,
+      "stars": "★★½",
+      "rewatched": false,
+      "permalink": "paper-tiger-2026"
+    },
+    {
+      "watched_on": "2026-12-20",
+      "title": "The Killer",
+      "year": 2023,
+      "rating": 2.5,
+      "liked": false,
+      "stars": "★★½",
+      "rewatched": true,
+      "permalink": "the-killer-2023/1"
+    },
+    {
+      "watched_on": "2026-12-19",
+      "title": "The Only Living Pickpocket in New York",
+      "year": 2026,
+      "rating": 1.5,
+      "liked": false,
+      "stars": "★½",
+      "rewatched": false,
+      "permalink": "the-only-living-pickpocket-in-new-york"
+    },
     {
       "watched_on": "2026-12-18",
       "title": "Chronovisor",
